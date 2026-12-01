@@ -24,10 +24,10 @@
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
-| Compétence 1 |  |  |  |
-| Compétence 2  |  |  |  |
-|  Compétence 3 |  |  |  |
-|  Compétence 4 (hors cursus) |  |  |  |
+| CAMPPETRMAGM-3 | Rapport de Camp | Travail Obligatoire | Demander a Sébastien Pilet |
+| CAMPSTRASEDI-1  | Rapport de Camp | Travail Obligatoire | Demander à Brahimsamba Boom |
+|  GEOLSTRU-3 | Travail de Bachelor | Travail obligatoire | Poster dans Geopolis |
+|  Programmation | Projet tel que démineur et autre petit jeu | Passe temps personnel | sur mon GitHub personnel |
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
