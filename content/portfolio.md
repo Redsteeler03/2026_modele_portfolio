@@ -2,8 +2,6 @@
 
 **Orientation :** Géologie
 
-[Lien de l'arbre des connaissances](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/) *(filtre sur ton orientation)*
-
 ---
 
 ## 1. Cinq compétences que je reconnais avoir travaillées
@@ -27,7 +25,7 @@
 | CAMPPETRMAGM-3 | Rapport de Camp | Travail Obligatoire | Demander a Sébastien Pilet |
 | CAMPSTRASEDI-1  | Rapport de Camp | Travail Obligatoire | Demander à Brahimsamba Boom |
 |  GEOLSTRU-3 | Travail de Bachelor | Travail obligatoire | Poster dans Geopolis |
-|  Programmation | Projet tel que démineur et autre petit jeu | Passe temps personnel | sur mon GitHub personnel |
+|  Programmation | Projets tels que démineur et autres petits jeux | Passe temps personnel | sur mon GitHub personnel |
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
