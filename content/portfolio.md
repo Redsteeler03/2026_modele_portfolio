@@ -23,7 +23,7 @@
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
 | CAMPPETRMAGM-3 | Rapport de Camp | Travail Obligatoire | Demander a Sébastien Pilet |
-| CAMPSTRASEDI-1  | Rapport de Camp | Travail Obligatoire | Demander à Brahimsamba Boom |
+| CAMPSTRASEDI-1  | Rapport de Camp | Travail Obligatoire | Demander à Brahimsamba Bomou |
 |  GEOLSTRU-3 | Travail de Bachelor | Travail obligatoire | Poster dans Geopolis |
 |  Programmation | Projets tels que démineur et autres petits jeux | Passe temps personnel | sur mon GitHub personnel |
 ---
